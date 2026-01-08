@@ -132,7 +132,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="footer">
-        <p>Built with 💜 for Web3 beginners • No wallets were harmed in this playground</p>
+        <p>Built with 💜 from <strong>supermutec</strong> for Web3 beginners • No wallets were harmed in this playground</p>
       </footer>
     </main>
   );
